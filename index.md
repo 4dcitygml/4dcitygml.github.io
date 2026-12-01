@@ -4,8 +4,9 @@
 # 4dcitygml
 
 4dcitygml keeps a city's CityGML in a Git repository and changes it one building
-at a time. Each change is a pull request: checked by CI, reviewed, and merged
-into the history, so the model records when, what and why a building changed.
+at a time. Each change is proposed, checked automatically, looked at by the
+city's people, and merged into the history, so the model records when, what and
+why a building changed.
 The source-compatible edition stays canonical; other editions are generated as
 derived releases.
 
@@ -38,7 +39,7 @@ commit, so shared checks change only when the city updates the pin.
 ## Reference
 
 - [Exchange contract](https://github.com/4dcitygml/tools/blob/main/docs/exchange-contract.md):
-  what a city repository, its pull requests and the CI exchange
+  what a city repository, its proposals and pull requests, and the CI exchange
 - [Release and distribution status](https://github.com/4dcitygml/tools/blob/main/docs/shared-tooling-release.md)
 - [CityGML 2.0 to 3.0 + i-UR 4.0 converter](https://github.com/4dcitygml/tools/blob/main/docs/citygml2-to3-iur4.md)
 - [3DCityDB integration](https://github.com/4dcitygml/tools/blob/main/docs/3dcitydb-github-integration.md):
